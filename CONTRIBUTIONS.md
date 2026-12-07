@@ -4,6 +4,13 @@ Merged pull requests in third-party public repositories for the latest refreshed
 
 | Merged (UTC) | Repository | Pull request | Category | Repository license |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | [jverneuer/browsersmith](https://github.com/jverneuer/browsersmith) | [#119 docs: clarify the crawl concurrency cap](https://github.com/jverneuer/browsersmith/pull/119) | Documentation | MIT |
+| 2026-12-07 | [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery) | [#69 fix\(ch24\): validate TailSampler slow\_ms and keep\_rate](https://github.com/mannietech15/system-design-mastery/pull/69) | Bug fix and reliability | MIT |
+| 2026-12-07 | [tisankanj/slop-check](https://github.com/tisankanj/slop-check) | [#108 fix: skip tracked symlinks in all and branch modes](https://github.com/tisankanj/slop-check/pull/108) | Bug fix and reliability | MIT |
+| 2026-12-07 | [corail-labs/labcraft](https://github.com/corail-labs/labcraft) | [#602 runtime: release open held memory when a run stops on a fault](https://github.com/corail-labs/labcraft/pull/602) | Tooling and maintenance | Apache-2.0 |
+| 2026-12-07 | [tonydzi/whatsapp-mcp-kit](https://github.com/tonydzi/whatsapp-mcp-kit) | [#13 ci: run offline checks on Linux, macOS, and Windows and flag missing qrcode](https://github.com/tonydzi/whatsapp-mcp-kit/pull/13) | Tooling and maintenance | [MIT](https://github.com/tonydzi/whatsapp-mcp-kit/blob/910d0f3e91e1b1ed618f62ed3feebc426807632b/LICENSE) |
+| 2026-12-07 | [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#408 fix\(arabizi\): add lexicon batch 31 \(sayyara, shebak, korsy, trabeza, shanta, 2alam\)](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/408) | Bug fix and reliability | MIT |
+| 2026-12-07 | [sumioshi/wacrew](https://github.com/sumioshi/wacrew) | [#154 fix\(frontend\): remove stale 36x26 size from Escritório loading texts](https://github.com/sumioshi/wacrew/pull/154) | Bug fix and reliability | Apache-2.0 |
 | 2026-12-07 | [Parassharmaa/kumoba](https://github.com/Parassharmaa/kumoba) | [#266 docs\(skill\): add scroll example to desktop steps](https://github.com/Parassharmaa/kumoba/pull/266) | Documentation | Apache-2.0 |
 | 2026-12-06 | [sumioshi/wacrew](https://github.com/sumioshi/wacrew) | [#153 test\(web\): add unit tests for sla.ts and sync header comment](https://github.com/sumioshi/wacrew/pull/153) | Testing | Apache-2.0 |
 | 2026-12-06 | [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#407 fix\(arabizi\): add Egyptian number words \(talata, setta, tamanya, miyya, gineh\)](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/407) | Bug fix and reliability | MIT |

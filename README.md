@@ -13,23 +13,23 @@ This portfolio highlights changes merged into third-party projects. Each technic
 <!-- statistics:start -->
 | Metric | Count |
 | --- | ---: |
-| Verified merged pull requests | 127 |
+| Verified merged pull requests | 134 |
 | Unique public repositories | 47 |
 
 | Contribution category | Pull requests |
 | --- | ---: |
-| Documentation | 53 |
-| Bug fix and reliability | 39 |
-| Tooling and maintenance | 16 |
+| Documentation | 54 |
+| Bug fix and reliability | 43 |
+| Tooling and maintenance | 18 |
 | Testing | 10 |
 | Feature | 9 |
 
 | Primary repository language | Pull requests |
 | --- | ---: |
-| Python | 52 |
-| Rust | 39 |
-| JavaScript | 13 |
-| TypeScript | 13 |
+| Python | 55 |
+| Rust | 40 |
+| TypeScript | 15 |
+| JavaScript | 14 |
 | PHP | 4 |
 | F# | 1 |
 | GDScript | 1 |
