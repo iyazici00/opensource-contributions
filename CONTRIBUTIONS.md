@@ -4,6 +4,9 @@ Merged pull requests in third-party public repositories for the latest refreshed
 
 | Merged (UTC) | Repository | Pull request | Category | Repository license |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | [Parassharmaa/kumoba](https://github.com/Parassharmaa/kumoba) | [#266 docs\(skill\): add scroll example to desktop steps](https://github.com/Parassharmaa/kumoba/pull/266) | Documentation | Apache-2.0 |
+| 2026-12-06 | [sumioshi/wacrew](https://github.com/sumioshi/wacrew) | [#153 test\(web\): add unit tests for sla.ts and sync header comment](https://github.com/sumioshi/wacrew/pull/153) | Testing | Apache-2.0 |
+| 2026-12-06 | [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#407 fix\(arabizi\): add Egyptian number words \(talata, setta, tamanya, miyya, gineh\)](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/407) | Bug fix and reliability | MIT |
 | 2026-12-06 | [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#406 fix\(arabizi\): add everyday lexicon words \(t3ban, gaya, mat3am, bat3a, tmam, a5bar\)](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/406) | Bug fix and reliability | MIT |
 | 2026-12-06 | [sumioshi/wacrew](https://github.com/sumioshi/wacrew) | [#126 chore\(deps\): enable Dependabot for GitHub Actions and Docker](https://github.com/sumioshi/wacrew/pull/126) | Tooling and maintenance | Apache-2.0 |
 | 2026-12-06 | [corail-labs/labcraft](https://github.com/corail-labs/labcraft) | [#597 run.start: cap unknown panel element diagnostics at --max-report](https://github.com/corail-labs/labcraft/pull/597) | Tooling and maintenance | Apache-2.0 |
