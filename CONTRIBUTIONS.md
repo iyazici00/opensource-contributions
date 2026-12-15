@@ -4,6 +4,9 @@ Merged pull requests in third-party public repositories for the latest refreshed
 
 | Merged (UTC) | Repository | Pull request | Category | Repository license |
 | --- | --- | --- | --- | --- |
+| 2026-12-13 | [devdavidejesus/btc-toolkit](https://github.com/devdavidejesus/btc-toolkit) | [#124 test\(encoding\): use real addresses in test\_address and cover script-type edges](https://github.com/devdavidejesus/btc-toolkit/pull/124) | Testing | MIT |
+| 2026-12-11 | [StudentSuite/awesome-skills-plugins-for-students](https://github.com/StudentSuite/awesome-skills-plugins-for-students) | [#352 Fix moved GCSE tutor links and install sources](https://github.com/StudentSuite/awesome-skills-plugins-for-students/pull/352) | Bug fix and reliability | MIT |
+| 2026-12-10 | [kefyusuf/search-memory-mcp](https://github.com/kefyusuf/search-memory-mcp) | [#183 docs: fix relative link to ADR-0006](https://github.com/kefyusuf/search-memory-mcp/pull/183) | Documentation | ISC |
 | 2026-12-07 | [jverneuer/browsersmith](https://github.com/jverneuer/browsersmith) | [#119 docs: clarify the crawl concurrency cap](https://github.com/jverneuer/browsersmith/pull/119) | Documentation | MIT |
 | 2026-12-07 | [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery) | [#69 fix\(ch24\): validate TailSampler slow\_ms and keep\_rate](https://github.com/mannietech15/system-design-mastery/pull/69) | Bug fix and reliability | MIT |
 | 2026-12-07 | [tisankanj/slop-check](https://github.com/tisankanj/slop-check) | [#108 fix: skip tracked symlinks in all and branch modes](https://github.com/tisankanj/slop-check/pull/108) | Bug fix and reliability | MIT |
@@ -18,7 +21,7 @@ Merged pull requests in third-party public repositories for the latest refreshed
 | 2026-12-06 | [sumioshi/wacrew](https://github.com/sumioshi/wacrew) | [#126 chore\(deps\): enable Dependabot for GitHub Actions and Docker](https://github.com/sumioshi/wacrew/pull/126) | Tooling and maintenance | Apache-2.0 |
 | 2026-12-06 | [corail-labs/labcraft](https://github.com/corail-labs/labcraft) | [#597 run.start: cap unknown panel element diagnostics at --max-report](https://github.com/corail-labs/labcraft/pull/597) | Tooling and maintenance | Apache-2.0 |
 | 2026-12-06 | [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#405 fix\(arabizi\): add everyday lexicon words \(fadi, e7sas, na2es, 7alawa, sa3ed, nazra\)](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/405) | Bug fix and reliability | MIT |
-| 2026-12-06 | [mertkayacs/reevesagents](https://github.com/mertkayacs/reevesagents) | [#315 docs: sync localized provider troubleshooting](https://github.com/mertkayacs/reevesagents/pull/315) | Documentation | Apache-2.0 |
+| 2026-12-06 | [EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents) | [#315 docs: sync localized provider troubleshooting](https://github.com/EschatiaLabs/reevesagents/pull/315) | Documentation | Apache-2.0 |
 | 2026-12-06 | [TanbirRamim/vibereel](https://github.com/TanbirRamim/vibereel) | [#49 feat\(redact\): mask Shopify access tokens and Linear API keys](https://github.com/TanbirRamim/vibereel/pull/49) | Feature | MIT |
 | 2026-12-06 | [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#403 fix\(arabizi\): add lexicon batch 9 \(aswan, asyut, tanta, mansoura, alexandria, shaware3\)](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/403) | Bug fix and reliability | MIT |
 | 2026-12-06 | [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery) | [#65 fix: reject empty base62 codes](https://github.com/mannietech15/system-design-mastery/pull/65) | Bug fix and reliability | MIT |
