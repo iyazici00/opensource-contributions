@@ -4,6 +4,7 @@ Merged pull requests in third-party public repositories for the latest refreshed
 
 | Merged (UTC) | Repository | Pull request | Category | Repository license |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [lorenzopant/tmdb](https://github.com/lorenzopant/tmdb) | [#158 docs: fix the text route examples hostname](https://github.com/lorenzopant/tmdb/pull/158) | Documentation | MIT |
 | 2026-12-13 | [devdavidejesus/btc-toolkit](https://github.com/devdavidejesus/btc-toolkit) | [#124 test\(encoding\): use real addresses in test\_address and cover script-type edges](https://github.com/devdavidejesus/btc-toolkit/pull/124) | Testing | MIT |
 | 2026-12-11 | [StudentSuite/awesome-skills-plugins-for-students](https://github.com/StudentSuite/awesome-skills-plugins-for-students) | [#352 Fix moved GCSE tutor links and install sources](https://github.com/StudentSuite/awesome-skills-plugins-for-students/pull/352) | Bug fix and reliability | MIT |
 | 2026-12-10 | [kefyusuf/search-memory-mcp](https://github.com/kefyusuf/search-memory-mcp) | [#183 docs: fix relative link to ADR-0006](https://github.com/kefyusuf/search-memory-mcp/pull/183) | Documentation | ISC |
